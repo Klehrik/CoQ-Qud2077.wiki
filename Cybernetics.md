@@ -20,11 +20,10 @@
 <img width="512" alt="image" src="https://github.com/user-attachments/assets/884e5025-2baa-4667-af1c-0dbbf9f1ffc2" />
 
 - +0.15% per compute
+- Does *not* proc on Single Weapon Fighting's second attack.
 
 ---
 
 <img width="512" alt="image" src="https://github.com/user-attachments/assets/57f3fd13-7092-47f2-a731-20290c0c46bc" />
 <img width="512" alt="image" src="https://github.com/user-attachments/assets/2f0cdd6f-51e7-4aab-8e91-e5f2b834abe8" />
 <img width="512" alt="image" src="https://github.com/user-attachments/assets/43477e3e-df15-4f67-804f-04547bdc1403" />
-
-- Does *not* proc on Single Weapon Fighting's second attack.
