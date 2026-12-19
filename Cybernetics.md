@@ -14,6 +14,7 @@
 <img width="512" alt="image" src="https://github.com/user-attachments/assets/8d0f0f9a-7543-430e-9960-bf39bbde6cbf" />
 
 - +0.5% per compute
+- Starting cybernetic option
 
 ---
 
